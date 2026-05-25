@@ -53,7 +53,7 @@ const teamData = [
         id: 7,
         name: 'MR. MOHD GULZAR',
         role: 'District Co-Ordinator (Moradabad)',
-        image: '/images/team/Gulzar.png',
+        image: '/images/team/gulzar.jpg.jpeg',
     },
     {
         id: 8,
@@ -89,17 +89,17 @@ const Team = () => {
                     <div className="team-header">
 
                         <span>
-                            AFLISH FOUNDATION TEAM
+                            OUR LEADERSHIP TEAM
                         </span>
 
                         <h1>
-                            MEET OUR LEADERSHIP
+                            Dedicated People Behind Our Mission
                         </h1>
 
                         <p>
-                            Dedicated professionals building impactful initiatives,
-                            empowering communities, and creating meaningful social change.
-                        </p>
+                                        Our leadership team is committed to empowering communities,
+            promoting humanity, and creating meaningful impact through
+            service, compassion, and responsible leadership.                     </p>
 
                     </div>
 

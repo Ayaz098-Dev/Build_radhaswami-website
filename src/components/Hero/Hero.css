@@ -9,9 +9,9 @@
   background:
   linear-gradient(
   135deg,
-  purple,
-  purple,
-  purple
+  #4b006e,
+  #2d003f,
+  #14001f
   );
 
   box-shadow:
@@ -33,7 +33,7 @@
   border-radius: 50%;
 
   background:
-  rgba(255,255,255,0.18);
+rgba(255,255,255,0.05);
 
   filter: blur(120px);
 
@@ -52,9 +52,8 @@
   height: 450px;
 
   border-radius: 50%;
-
-  background:
-  rgba(255,255,255,0.12);
+background:
+rgba(255,255,255,0.04);
 
   filter: blur(100px);
 
@@ -65,20 +64,20 @@
 /* CARD */
 
 .hero-card{
-  position: relative;
+    position: relative;
   z-index: 2;
 
   max-width: 1200px;
 
   margin: auto;
 
-  background:
-  rgba(255,255,255,0.14);
+ background:
+rgba(0,0,0,0.35);
 
-  border:
-  1px solid rgba(255,255,255,0.35);
+border:
+1px solid rgba(255,255,255,0.08);
 
-  padding: 80px 60px;
+  padding: 70px 55px;
 
   border-radius: 35px;
 
@@ -87,12 +86,17 @@
   backdrop-filter: blur(24px);
 
   box-shadow:
-  0 25px 60px rgba(0,0,0,0.18),
-  0 10px 35px rgba(255,255,255,0.12),
-  inset 0 1px 1px rgba(255,255,255,0.35),
-  0 0 60px rgba(255,255,255,0.10);
+0 15px 40px rgba(0,0,0,0.25);
 
   transition: 0.4s ease;
+
+/*New Changes*/
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.45);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 24px;
+  padding: 40px;
+
 }
 
 /* TOP LIGHT EFFECT */
@@ -124,8 +128,7 @@
 
 .hero-card:hover{
   transform:
-  translateY(-8px)
-  scale(1.01);
+  translateY(-4px);
 
   box-shadow:
   0 35px 80px rgba(0,0,0,0.22),
@@ -138,8 +141,8 @@
   font-family: 'Cinzel', serif;
 font-weight: 600;
 letter-spacing: 1px;
-text-transform: capitalize;
-  font-size: 42px;
+text-transform: uppercase;
+  font-size: 56px;
 
   margin-bottom: 24px;
 
@@ -174,7 +177,7 @@ text-transform: capitalize;
   color: rgba(255,255,255,0.92);
 font-family: 'Inter', sans-serif;
 font-weight: 400;
-  font-size: 20px;
+  font-size: 18px;
 
   line-height: 1.9;
 

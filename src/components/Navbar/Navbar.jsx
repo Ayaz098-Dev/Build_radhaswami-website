@@ -3,7 +3,13 @@ import './Navbar.css'
 import { NavLink, useNavigate } from 'react-router-dom'
 
 const Navbar = ({ scrollValue = 650 }) => {
+
+  // EXISTING SCROLL STATE
   const [scrolled, setScrolled] = useState(false)
+
+  // NEW: MOBILE MENU STATE
+  // Ye mobile navbar open/close ke liye use ho raha hai
+  const [menuOpen, setMenuOpen] = useState(false)
 
   useEffect(() => {
 
@@ -32,7 +38,9 @@ const Navbar = ({ scrollValue = 650 }) => {
       {/* LOGO */}
 
       <div className="logo">
+
         <img src="/images/LOGO.jpeg" alt="" />
+
         <div className="logo-text">
 
           <h2>AFLISH GROUP</h2>
@@ -42,21 +50,41 @@ const Navbar = ({ scrollValue = 650 }) => {
           </span>
 
         </div>
+
+      </div>
+
+      {/* NEW: MOBILE MENU BUTTON */}
+      {/* Mobile screen pe ☰ icon show hoga */}
+      <div
+        className="menu-toggle"
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        ☰
       </div>
 
       {/* NAV LINKS */}
 
-      <ul className="nav-links">
+      {/* NEW:
+          menuOpen true hoga to active-menu class add hogi
+          jo mobile menu ko open karegi
+      */}
+      {/*<ul className={menuOpen ? "nav-links active-menu" : "nav-links"}>*/}
 
+      <ul className={`nav-links ${menuOpen ? "active-menu" : ""}`}>
         <li>
           <NavLink
             to="/"
             className={({ isActive }) =>
               isActive ? "active" : ""
             }
+
+            // NEW:
+            // Link click hote hi mobile menu close ho jayega
+            onClick={() => setMenuOpen(false)}
           >
 
             Home
+
           </NavLink>
         </li>
 
@@ -66,9 +94,13 @@ const Navbar = ({ scrollValue = 650 }) => {
             className={({ isActive }) =>
               isActive ? "active" : ""
             }
+
+            // NEW
+            onClick={() => setMenuOpen(false)}
           >
 
             About
+
           </NavLink>
         </li>
 
@@ -78,20 +110,29 @@ const Navbar = ({ scrollValue = 650 }) => {
             className={({ isActive }) =>
               isActive ? "active" : ""
             }
+
+            // NEW
+            onClick={() => setMenuOpen(false)}
           >
 
             Services
+
           </NavLink>
         </li>
+
         <li>
           <NavLink
             to="/schemes"
             className={({ isActive }) =>
               isActive ? "active" : ""
             }
+
+            // NEW
+            onClick={() => setMenuOpen(false)}
           >
 
             Scheme
+
           </NavLink>
         </li>
 
@@ -101,22 +142,31 @@ const Navbar = ({ scrollValue = 650 }) => {
             className={({ isActive }) =>
               isActive ? "active" : ""
             }
+
+            // NEW
+            onClick={() => setMenuOpen(false)}
           >
 
             Gallery
+
           </NavLink>
         </li>
-        <li>
-  <NavLink
-    to="/partners"
-    className={({ isActive }) =>
-      isActive ? "active" : ""
-    }
-  >
 
-    Partners
-  </NavLink>
-</li>
+        <li>
+          <NavLink
+            to="/partners"
+            className={({ isActive }) =>
+              isActive ? "active" : ""
+            }
+
+            // NEW 
+            onClick={() => setMenuOpen(false)}
+          >
+
+            Partners
+
+          </NavLink>
+        </li>
 
         <li>
           <NavLink
@@ -124,12 +174,15 @@ const Navbar = ({ scrollValue = 650 }) => {
             className={({ isActive }) =>
               isActive ? "active" : ""
             }
+
+            // NEW
+            onClick={() => setMenuOpen(false)}
           >
 
             Team
+
           </NavLink>
         </li>
-        
 
         <li>
           <NavLink
@@ -137,9 +190,13 @@ const Navbar = ({ scrollValue = 650 }) => {
             className={({ isActive }) =>
               isActive ? "active" : ""
             }
+
+            // NEW
+            onClick={() => setMenuOpen(false)}
           >
 
             Contact
+
           </NavLink>
         </li>
 
@@ -155,6 +212,7 @@ const Navbar = ({ scrollValue = 650 }) => {
         >
 
           Donate Now
+
         </button>
 
       </div>

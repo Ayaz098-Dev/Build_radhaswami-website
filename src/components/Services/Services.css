@@ -267,3 +267,40 @@ background-position: 0% 50%;
 }
 
 }
+
+/* =========================
+   SERVICE IMAGES
+========================= */
+
+.service-image{
+
+    width: 100%;
+
+    height: 240px;
+
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    margin-bottom: 22px;
+
+    background: white;
+}
+
+.service-image img{
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s ease;
+}
+
+/* IMAGE HOVER */
+
+.services-page-card:hover .service-image img{
+
+    transform: scale(1.05);
+}

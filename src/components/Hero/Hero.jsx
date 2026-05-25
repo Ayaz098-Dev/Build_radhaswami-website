@@ -4,17 +4,21 @@ import { motion } from 'framer-motion'
 const Hero = () => {
   return (
     <section className="hero-section">
-      <motion.div
-        initial={{ opacity: 0, scale: 0.9 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.8 }}
-        className="hero-card"
-      >
-        <h2 className="gradient-text">WELCOME TO DIVINE PEACE</h2>
+     <motion.div
+    initial={{ opacity: 0, y: 40 }}
+    animate={{ opacity: 1, y: 0 }}
+    transition={{ duration: 1 }}
+    className="hero-card"
+     >
+
+        <h2 className="gradient-text">
+          Humanity For Better World
+        </h2>
 
         <p>
-          Experience spiritual wisdom with elegant modern digital experience.
-        </p>
+        Helping Humanity Through Spiritual Wisdom,
+        Service & Community Empowerment.
+      </p>
       </motion.div>
     </section>
   )

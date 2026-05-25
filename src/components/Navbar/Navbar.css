@@ -1,7 +1,6 @@
 /* =========================
    ULTRA PREMIUM NAVBAR
 ========================= */
-
 .navbar{
 
     position: fixed;
@@ -21,7 +20,10 @@
 
     z-index: 999;
 
-    background: transparent;
+    /*background: transparent;*/
+    background: rgba(10,10,10,0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 
     border-bottom: 1px solid rgba(128,0,128,0.10);
 
@@ -33,7 +35,8 @@
 }
 .active-navbar{
 
-    background: rgba(255,255,255,0.96);
+    /*background: rgba(255,255,255,0.96);*/
+    background: rgba(15,15,15,0.92);
 
     backdrop-filter: blur(18px);
 
@@ -103,7 +106,8 @@
 
  display: inline-block;   
 animation-fill-mode: forwards;
-    color: purple;
+   /* color: purple;*/
+   color: #ffffff;
 
     font-size: 11px;
 
@@ -119,9 +123,11 @@ animation-fill-mode: forwards;
 
     border-right: 2px solid purple;
 margin-left:25px;
-    animation:
+    /*animation:
     typing 7s steps(22) infinite,
-    blink 0.7s infinite;
+    blink 0.7s infinite;*/
+    animation: none;
+    border-right: none;
 }
 .logo img{
 
@@ -147,7 +153,8 @@ margin-left:25px;
     box-shadow:
     0 10px 30px rgba(128,0,128,0.10);
 
-    animation: logoRotate 12s linear infinite;
+    /*animation: logoRotate 12s linear infinite;*/
+    transition: 0.3s ease;
 }
 
 .logo img:hover{
@@ -165,7 +172,10 @@ margin-left:25px;
 
     font-family: 'Cinzel', serif;
 
-    font-size: 24px;
+    /*changes*/
+    font-size: 22px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 
     font-weight: 800;
 
@@ -227,7 +237,8 @@ margin-left:25px;
 
     align-items: center;
 
-    gap: 1px;
+    /*gap: 1px;*/
+    gap: 10px;
 
     list-style: none;
 
@@ -266,7 +277,7 @@ margin-left:25px;
 
 .nav-links li a.active{
 
-    background: purple;
+    /*background: purple;*/
 
     color: white;
 
@@ -278,13 +289,18 @@ margin-left:25px;
 
 /* NAV HOVER EFFECT */
 
-.nav-links li a:hover{
+/*.nav-links li a:hover{
 
     background: purple;
+    background: #6a1b9a;
 
     color: white;
-     /* padding: 20px 9px; */
-        /* border-radius:50%; */
+      padding: 20px 9px; 
+        border-radius:50%;
+}*/
+.nav-links li a:hover{
+    background: rgba(255,255,255,0.10);
+    color: white;
 }
 
 /* REMOVE OLD UNDERLINE */
@@ -382,57 +398,7 @@ margin-left:25px;
     transform: scale(1.08);
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
 
-@media(max-width:992px){
-
-    .navbar{
-        padding: 18px 6%;
-    }
-
-    .nav-links{
-        display: none;
-    }
-
-    .donate-btn{
-        display: none;
-    }
-
-    .mobile-menu{
-        display: block;
-    }
-
-    .logo img{
-        width: 62px;
-        height: 62px;
-    }
-
-    .logo h2{
-        font-size: 24px;
-    }
-}
-
-@media(max-width:768px){
-
-    .navbar{
-        padding: 16px 5%;
-    }
-
-    .logo{
-        gap: 12px;
-    }
-
-    .logo img{
-        width: 56px;
-        height: 56px;
-    }
-
-    .logo h2{
-        font-size: 21px;
-    }
-}
 
 /* LOGO ROTATION */
 
@@ -469,5 +435,112 @@ margin-left:25px;
 
     50%{
         border-color: transparent;
+    }
+}
+
+
+
+/*New Lines Add drop-down Hamburger menu*/
+
+
+/* =========================
+   FINAL MOBILE NAV FIX
+========================= */
+
+.menu-toggle{
+
+    display: none;
+}
+
+/* MOBILE */
+
+@media(max-width:992px){
+
+    /* HAMBURGER */
+
+    .menu-toggle{
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        font-size: 28px;
+
+        color: white;
+
+        cursor: pointer;
+
+        z-index: 99999;
+    }
+
+    /* MOBILE MENU */
+
+    .nav-links{
+
+        position: absolute !important;
+
+        top: 85px;
+
+        right: -300px;
+
+        width: 240px;
+
+        background: rgba(20,20,20,0.98);
+
+        backdrop-filter: blur(12px);
+
+        -webkit-backdrop-filter: blur(12px);
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 20px;
+
+        gap: 12px;
+
+        border-radius: 18px;
+
+        transition: 0.4s ease;
+
+        z-index: 9999;
+    }
+
+    /* MENU OPEN */
+
+    .nav-links.active-menu{
+
+        right: 10px;
+    }
+
+    /* LINKS */
+
+    .nav-links li{
+
+        width: 100%;
+    }
+
+    .nav-links li a{
+
+        display: block;
+
+        width: 100%;
+
+        padding: 12px 14px;
+
+        font-size: 15px;
+
+        border-radius: 10px;
+    }
+
+    /* HIDE DONATE BUTTON */
+
+    .nav-btns{
+
+        display: none;
     }
 }

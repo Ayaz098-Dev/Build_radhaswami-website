@@ -22,11 +22,21 @@ const ServicesPage = () => {
         </div>
 
         <div className="services-page-grid">
-  <div className="services-page-card">
-            <h2>Loan Assistance Services</h2>
-            <p>
-              AFLISH Group of Companies helps individuals who face difficulties in obtaining loans from banks or financial institutions. 
- Services Include: 
+ <div className="services-page-card">
+
+  {/* SERVICE IMAGE */}
+
+  <div className="service-image">
+
+    <img
+     src="/images/img2.jpeg"
+      alt="Loan Assistance"
+    />
+
+    </div>
+  <h2>Loan Assistance Services</h2>
+              <p>AFLISH Group of Companies helps individuals who face difficulties in obtaining loans from banks or financial institutions. </p>
+ <p>Services Include: 
  Personal Loan Assistance 
  Business Loan Guidance 
  Vehicle Loan Support
@@ -36,7 +46,8 @@ const ServicesPage = () => {
   The company aims to help people fulfill their dreams of business growth, home ownership, and financial stability. 
  
             </p>
-          </div>
+</div>
+          
           <div className="services-page-card">
 
   <h2>Credit Card Services</h2>
